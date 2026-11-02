@@ -490,26 +490,15 @@ return {
   },
   {
     'petertriho/nvim-scrollbar',
-    dependencies = { 'kevinhwang91/nvim-hlslens', 'lewis6991/gitsigns.nvim' },
-    init = function()
-      vim.api.nvim_set_keymap(
-        'n',
-        'n',
-        [[:execute('normal! ' . v:count1 . 'n')<CR>:lua require('hlslens').start()<CR>]],
-        opts
-      )
-      vim.api.nvim_set_keymap(
-        'n',
-        'N',
-        [[:execute('normal! ' . v:count1 . 'N')<CR>:lua require('hlslens').start()<CR>]],
-        opts
-      )
-    end,
-    config = function()
-      require('scrollbar').setup()
-      require('scrollbar.handlers.search').setup()
-      require('scrollbar.handlers.gitsigns').setup()
-    end,
+    lazy = false,
+    opts = {
+      providers = { mini_diff = true },
+      scrollbar = { preset = 'search' },
+      minimap = {
+        enabled = true,
+        preset = 'compact',
+      },
+    },
   },
   {
     'haya14busa/vim-asterisk',
@@ -745,6 +734,11 @@ return {
       file_types = { 'markdown', 'Avante' },
       code = {
         border = 'thin',
+      },
+      html = {
+        comment = {
+          conceal = false,
+        },
       },
     },
   },

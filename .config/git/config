@@ -8,8 +8,6 @@
 	defaultBranch = main
 [pull]
 	rebase = true
-[diff]
-  external = difft
 [merge]
 	conflictstyle = zdiff3
 [ghq]

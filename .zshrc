@@ -1,4 +1,78 @@
 #--------------------------------------------------------------------#
+#                            environments                            #
+#--------------------------------------------------------------------#
+
+# zsh
+export HISTFILE=$HOME/.zsh_history
+export HISTSIZE=2000
+export SAVEHIST=1000
+export WORDCHARS='*?_-.[]~=&;!#$%^(){}<>'
+export fpath=(~/.zsh/completions ~/.local/share/zsh/completions ~/.local/share/zsh/site-functions $fpath)
+
+# lang
+export LANG=en_US.UTF-8
+
+# xdg
+export XDG_CONFIG_DIRS=/etc/xdg
+export XDG_CONFIG_HOME=$HOME/.config
+export XDG_CACHE_HOME=$HOME/.cache
+export XDG_DATA_HOME=$HOME/.local/share
+export XDG_STATE_HOME=$HOME/.local/state
+
+# editor
+export EDITOR=vim
+
+# gpg
+export GPG_TTY=$TTY
+
+# fzf
+export FZF_PREVIEW_FILE_CMD='bat --color=always --style=numbers'
+export FZF_PREVIEW_DIR_CMD='eza -1 --color=always'
+export FZF_DEFAULT_COMMAND='fd --hidden --follow --exclude .git'
+export FZF_DEFAULT_OPTS="\
+  --height 40% --layout=reverse --border --bind ctrl-u:preview-up,ctrl-d:preview-down \
+  --color=bg+:#313244,bg:#1E1E2E,spinner:#F5E0DC,hl:#F38BA8 \
+  --color=fg:#CDD6F4,header:#F38BA8,info:#CBA6F7,pointer:#F5E0DC \
+  --color=marker:#B4BEFE,fg+:#CDD6F4,prompt:#CBA6F7,hl+:#F38BA8 \
+  --color=selected-bg:#45475A \
+  --color=border:#6C7086,label:#CDD6F4
+  --multi"
+export FZF_CTRL_T_OPTS="--preview '$FZF_PREVIEW_FILE_CMD {}'"
+export FZF_ALT_C_OPTS="--preview '$FZF_PREVIEW_DIR_CMD {}'"
+
+# bin
+export PATH=$HOME/.local/bin:$PATH
+
+# npm
+export NPM_CONFIG_PREFIX="$HOME/.local"
+
+# pnpm
+export PNPM_HOME="$HOME/.local/share/pnpm"
+export PATH="$PNPM_HOME/bin:$PATH"
+
+# go
+export GOPATH=$HOME/go
+export PATH=$GOPATH/bin:$PATH
+
+# rust
+export PATH=$HOME/.cargo/bin:$PATH
+
+# haskell
+export PATH=$HOME/.ghcup/bin:$PATH
+
+# python
+export PYTHONDONTWRITEBYTECODE=1
+export PIPENV_VENV_IN_PROJECT=true
+export PIPENV_VERBOSITY=-1
+
+# dotnet
+export PATH=$HOME/.dotnet/tools:$PATH
+
+# AWS
+export AWS_VAULT_BACKEND=pass
+
+
+#--------------------------------------------------------------------#
 #                            zsh options                             #
 #--------------------------------------------------------------------#
 
@@ -26,14 +100,17 @@ setopt list_packed
 setopt list_types
 
 zstyle ':completion:*' menu yes select
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
 
 setopt no_auto_remove_slash
 setopt auto_param_slash
 setopt auto_param_keys
 setopt magic_equal_subst
 
-autoload -Uz compinit && compinit
-autoload -Uz promptinit && promptinit
+# Run the compaudit security check only when the dump is older than 24h.
+autoload -Uz compinit
+() { if (( $# )); then compinit -C; else compinit; fi } ${ZDOTDIR:-$HOME}/.zcompdump(N.mh-24)
+
 
 #--------------------------------------------------------------------#
 #                               zinit                                #
@@ -49,10 +126,12 @@ autoload -Uz _zinit
 (( ${+_comps} )) && _comps[zinit]=_zinit
 
 zinit light zsh-users/zsh-completions
-zinit light zsh-users/zsh-autosuggestions
-zinit light zsh-users/zsh-syntax-highlighting
-zinit light hlissner/zsh-autopair
 zinit light Aloxaf/fzf-tab
+# Load widget-wrapping plugins after the first prompt; fzf-tab must load before them.
+zinit wait lucid light-mode for \
+  atload'_zsh_autosuggest_start' zsh-users/zsh-autosuggestions \
+  hlissner/zsh-autopair \
+  zsh-users/zsh-syntax-highlighting
 zstyle ':completion:*:git-checkout:*' sort false
 zstyle ':completion:*:descriptions' format '[%d]'
 zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS}
@@ -62,6 +141,7 @@ zstyle ':fzf-tab:*' fzf-flags --color=fg:1,fg+:2 --bind=tab:accept
 zstyle ':fzf-tab:*' use-fzf-default-opts yes
 zstyle ':fzf-tab:*' switch-group '<' '>'
 zstyle ':fzf-tab:*' fzf-min-height 20
+
 
 #--------------------------------------------------------------------#
 #                             functions                              #
@@ -86,6 +166,7 @@ zle -N _do_nothing
 
 function gi() { curl -sLw "\n" https://www.toptal.com/developers/gitignore/api/$@ ;}
 
+
 #--------------------------------------------------------------------#
 #                             key binds                              #
 #--------------------------------------------------------------------#
@@ -93,6 +174,8 @@ function gi() { curl -sLw "\n" https://www.toptal.com/developers/gitignore/api/$
 bindkey "^g" _fzf_ghq
 bindkey "^d" _do_nothing
 bindkey -r "^S"
+[[ -t 0 ]] && stty -ixon
+
 
 #--------------------------------------------------------------------#
 #                               setup                                #
@@ -139,101 +222,28 @@ if command -v starship > /dev/null 2>&1; then
   eval "$(starship init zsh)"
 fi
 
-#--------------------------------------------------------------------#
-#                            environments                            #
-#--------------------------------------------------------------------#
-
-# zsh
-export HISTFILE=$HOME/.zsh_history
-export HISTSIZE=2000
-export SAVEHIST=1000
-export WORDCHARS='*?_-.[]~=&;!#$%^(){}<>'
-compctl -M 'm:{a-z}={A-Z}'
-export fpath=(~/.local/share/zsh/completions ~/.local/share/zsh/site-functions $fpath)
-
-# lang
-export LANG=en_US.UTF-8
-
-# xdg
-export XDG_CONFIG_DIRS=/etc/xdg
-export XDG_CONFIG_HOME=$HOME/.config
-export XDG_CACHE_HOME=$HOME/.cache
-export XDG_DATA_HOME=$HOME/.local/share
-export XDG_STATE_HOME=$HOME/.local/state
-
-# editor
-export EDITOR=vim
-
-# stty
-stty -ixon
-
-# gpg
-export GPG_TTY=$(tty)
-
-# fzf
-export FZF_PREVIEW_FILE_CMD='bat --color=always --style=numbers'
-export FZF_PREVIEW_DIR_CMD='eza -1 --color=always'
-export FZF_DEFAULT_COMMAND='fd --hidden --follow --exclude .git'
-export FZF_DEFAULT_OPTS="\
-  --height 40% --layout=reverse --border --bind ctrl-u:preview-up,ctrl-d:preview-down \
-  --color=bg+:#313244,bg:#1E1E2E,spinner:#F5E0DC,hl:#F38BA8 \
-  --color=fg:#CDD6F4,header:#F38BA8,info:#CBA6F7,pointer:#F5E0DC \
-  --color=marker:#B4BEFE,fg+:#CDD6F4,prompt:#CBA6F7,hl+:#F38BA8 \
-  --color=selected-bg:#45475A \
-  --color=border:#6C7086,label:#CDD6F4
-  --multi"
-export FZF_CTRL_T_OPTS="--preview '$FZF_PREVIEW_FILE_CMD {}'"
-export FZF_ALT_C_OPTS="--preview '$FZF_PREVIEW_DIR_CMD {}'"
-
-# bin
-export PATH=$HOME/.local/bin:$PATH
-
-# npm
-export NPM_CONFIG_PREFIX="$HOME/.local"
-
-# go
-export GOPATH=$HOME/go
-export PATH=$GOPATH/bin:$PATH
-
-# rust
-export PATH=$HOME/.cargo/bin:$PATH
-
-# python
-export PYTHONDONTWRITEBYTECODE=1
-export PIPENV_VENV_IN_PROJECT=true
-export PIPENV_VERBOSITY=-1
-
-# dotnet
-export PATH=$HOME/.dotnet/tools:$PATH
-
-# AWS
-export AWS_VAULT_BACKEND=pass
-
-# turso
-export PATH=$HOME/.turso:$PATH
-
-# opencode
-export PATH=$HOME/.opencode/bin:$PATH
-
 
 #--------------------------------------------------------------------#
 #                              aliases                               #
 #--------------------------------------------------------------------#
 
-if command -v nvim > /dev/null 2>&1; then
-  alias vim='nvim'
-  alias vi='nvim --noplugin -c "set nohlsearch" -c "set inccommand=" -c "highlight Normal ctermbg=none guibg=none"'
-fi
 if command -v eza > /dev/null 2>&1; then
-  alias ls='eza --icons'
-  alias ll='eza --icons -l --header --git --git-repos --time-style=long-iso'
-  alias tree='eza --icons -l -T --header --git --git-repos --time-style=long-iso -I=.git'
+  alias ls='eza --icons=auto'
+  alias ll='eza --icons=auto -l --header --git-repos-no-status --time-style=long-iso'
+  alias tree='eza -T --header --git-repos-no-status --git-ignore --time-style=long-iso'
 fi
 if command -v bat > /dev/null 2>&1; then
   alias cat='bat'
 fi
 if command -v zoxide > /dev/null 2>&1; then
   alias z='__zoxide_zi "$@"'
+fi
+if command -v nvim > /dev/null 2>&1; then
+  alias vim='nvim'
+  alias vi='nvim --noplugin -c "set nohlsearch" -c "set inccommand=" -c "highlight Normal ctermbg=none guibg=none"'
+fi
+if command -v g++ > /dev/null 2>&1; then
+  alias g++="g++ -std=c++23 -Wall"
 fi
 if command -v pbcopy > /dev/null 2>&1; then
   alias clip='pbcopy'
@@ -244,14 +254,21 @@ fi
 if command -v win32yank.exe > /dev/null 2>&1; then
   alias clip='win32yank.exe -i --crlf'
 fi
-alias g++="g++ -std=c++23 -Wall"
+
 
 #--------------------------------------------------------------------#
-#                               tmux                                 #
+#                               herdr                                #
 #--------------------------------------------------------------------#
 
 if command -v herdr > /dev/null 2>&1; then
-  if [[ -z "$HERDR_ENV" ]] && [[ "$TERM_PROGRAM" != 'vscode' ]] && [[ "$TERM_PROGRAM" != 'kiro' ]]; then
+  if [[ -z "$HERDR_ENV" ]]; then
     herdr
   fi
 fi
+
+
+#--------------------------------------------------------------------#
+#                               local                                #
+#--------------------------------------------------------------------#
+
+[[ -f ~/.zshrc.local ]] && source ~/.zshrc.local

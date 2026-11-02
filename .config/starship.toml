@@ -7,9 +7,6 @@ success_symbol = "[[󰄛](green) ❯](peach)"
 error_symbol = "[[󰄛](red) ❯](peach)"
 vimcmd_symbol = "[󰄛 ❮](subtext1)"
 
-[git_branch]
-style = "bold mauve"
-
 [directory]
 truncation_length = 4
 style = "bold lavender"
@@ -41,3 +38,24 @@ surface0 = "#313244"
 base = "#1e1e2e"
 mantle = "#181825"
 crust = "#11111b"
+
+[git_branch]
+disabled = false
+
+[git_commit]
+disabled = false
+
+[git_state]
+disabled = false
+
+[git_metrics]
+disabled = true
+
+[git_status]
+disabled = true
+
+[docker_context]
+disabled = true
+
+[netns]
+disabled = true

@@ -4,7 +4,7 @@ email = "25551031+motikix@users.noreply.github.com"
 
 [working-copy]
 eol-conversion = "none"
+exec-bit-change = "ignore"
 
 [ui]
 default-command = ["status", "--no-pager"]
-diff-formatter = ["difft", "--color=always", "$left", "$right"]
