@@ -6,10 +6,13 @@ return {
   -- Package Manager
   {
     'mason-org/mason.nvim',
+    cmd = 'Mason',
     config = true,
   },
   {
     'mason-org/mason-lspconfig.nvim',
+    event = { 'BufReadPre', 'BufNewFile' },
+    dependencies = { 'mason-org/mason.nvim', 'neovim/nvim-lspconfig' },
     config = true,
   },
 
@@ -182,6 +185,7 @@ return {
   {
     'akinsho/bufferline.nvim',
     version = '*',
+    event = 'VeryLazy',
     dependencies = {
       'nvim-tree/nvim-web-devicons',
     },
@@ -222,7 +226,7 @@ return {
   -- Statusline
   {
     'nvim-lualine/lualine.nvim',
-    event = 'ColorScheme',
+    event = 'VeryLazy',
     config = function()
       require('lualine').setup({
         options = {
@@ -416,6 +420,7 @@ return {
   },
   {
     'numToStr/Comment.nvim',
+    event = 'VeryLazy',
     dependencies = {
       'JoosepAlviste/nvim-ts-context-commentstring',
     },
@@ -490,7 +495,7 @@ return {
   },
   {
     'petertriho/nvim-scrollbar',
-    lazy = false,
+    event = 'VeryLazy',
     opts = {
       providers = { mini_diff = true },
       scrollbar = { preset = 'search' },
@@ -567,6 +572,7 @@ return {
   -- LSP
   {
     'neovim/nvim-lspconfig',
+    lazy = true,
     dependencies = {
       'b0o/schemastore.nvim',
     },
@@ -640,13 +646,6 @@ return {
 
   -- Completion
   {
-    'L3MON4D3/LuaSnip',
-    dependencies = { 'rafamadriz/friendly-snippets' },
-    config = function()
-      require('luasnip.loaders.from_vscode').lazy_load({ paths = './snippets' })
-    end,
-  },
-  {
     'saghen/blink.cmp',
     dependencies = { 'rafamadriz/friendly-snippets' },
     version = '1.*',
@@ -680,6 +679,8 @@ return {
   -- Linter / Formatter
   {
     'stevearc/conform.nvim',
+    event = 'BufWritePre',
+    cmd = 'ConformInfo',
     opts = {
       formatters_by_ft = {
         lua = { 'stylua' },
