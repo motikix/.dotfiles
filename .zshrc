@@ -73,6 +73,29 @@ export AWS_VAULT_BACKEND=pass
 
 
 #--------------------------------------------------------------------#
+#                               herdr                                #
+#--------------------------------------------------------------------#
+
+# mise (herdr is installed via mise, so activate it before launching herdr)
+if command -v mise > /dev/null 2>&1; then
+  eval "$(mise activate zsh)"
+fi
+
+# herdr: launch before p10k instant prompt, which points stdin at /dev/null
+# and stdout at a file until init finishes, so a TUI started later hangs.
+if [[ -z "$HERDR_ENV" ]] && command -v herdr > /dev/null 2>&1; then
+  herdr
+fi
+
+# Enable Powerlevel10k instant prompt. Keep it above everything that is slow but below herdr.
+# Initialization code that may require console input (password prompts, [y/n]
+# confirmations, etc.) must go above this block; everything else may go below.
+if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
+  source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
+fi
+
+
+#--------------------------------------------------------------------#
 #                            zsh options                             #
 #--------------------------------------------------------------------#
 
@@ -125,11 +148,12 @@ source "${ZINIT_HOME}/zinit.zsh"
 autoload -Uz _zinit
 (( ${+_comps} )) && _comps[zinit]=_zinit
 
+zinit ice depth=1; zinit light romkatv/powerlevel10k
 zinit light zsh-users/zsh-completions
 zinit light Aloxaf/fzf-tab
 # Load widget-wrapping plugins after the first prompt; fzf-tab must load before them.
 zinit wait lucid light-mode for \
-  atload'_zsh_autosuggest_start' zsh-users/zsh-autosuggestions \
+  atload'_zsh_autosuggest_start' nocd zsh-users/zsh-autosuggestions \
   hlissner/zsh-autopair \
   zsh-users/zsh-syntax-highlighting
 zstyle ':completion:*:git-checkout:*' sort false
@@ -166,6 +190,31 @@ zle -N _do_nothing
 
 function gi() { curl -sLw "\n" https://www.toptal.com/developers/gitignore/api/$@ ;}
 
+# WSL: move with / print Windows (Explorer) paths
+if _exists_cmd wslpath; then
+  # usage: wcd ['C:\Users\foo']  (quote it: the shell eats unquoted backslashes)
+  # With no argument, goes to the Windows home (%USERPROFILE%, cached after first lookup).
+  function wcd() {
+    if (( $# > 1 )); then
+      echo "usage: wcd ['<windows path>']" >&2
+      return 1
+    fi
+    local target=$1
+    if (( $# == 0 )); then
+      if [[ -z $_WCD_WIN_HOME ]]; then
+        # Run cmd.exe from a drive path to avoid its UNC-cwd warning
+        _WCD_WIN_HOME=$(cd /mnt/c && /mnt/c/Windows/System32/cmd.exe /c 'echo %USERPROFILE%' 2>/dev/null | tr -d '\r')
+        [[ -n $_WCD_WIN_HOME ]] || { echo "wcd: cannot resolve Windows home" >&2; return 1; }
+      fi
+      target=$_WCD_WIN_HOME
+    fi
+    local dir
+    dir=$(wslpath -u "$target") || return
+    cd "$dir"
+  }
+  function wpwd() { wslpath -w "${1:-$PWD}" ;}
+fi
+
 
 #--------------------------------------------------------------------#
 #                             key binds                              #
@@ -180,10 +229,6 @@ bindkey -r "^S"
 #--------------------------------------------------------------------#
 #                               setup                                #
 #--------------------------------------------------------------------#
-
-if command -v mise > /dev/null 2>&1; then
-  eval "$(mise activate zsh)"
-fi
 
 if command -v herdr > /dev/null 2>&1; then
   source <(herdr completion zsh)
@@ -218,9 +263,8 @@ if command -v sops > /dev/null 2>&1; then
   source <(sops completion zsh)
 fi
 
-if command -v starship > /dev/null 2>&1; then
-  eval "$(starship init zsh)"
-fi
+# powerlevel10k (run `p10k configure` to regenerate ~/.p10k.zsh)
+[[ -f ~/.p10k.zsh ]] && source ~/.p10k.zsh
 
 
 #--------------------------------------------------------------------#
@@ -257,18 +301,9 @@ fi
 
 
 #--------------------------------------------------------------------#
-#                               herdr                                #
-#--------------------------------------------------------------------#
-
-if command -v herdr > /dev/null 2>&1; then
-  if [[ -z "$HERDR_ENV" ]]; then
-    herdr
-  fi
-fi
-
-
-#--------------------------------------------------------------------#
 #                               local                                #
 #--------------------------------------------------------------------#
 
-[[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
+if [[ -f ~/.zshrc.local ]]; then
+  source ~/.zshrc.local
+fi
