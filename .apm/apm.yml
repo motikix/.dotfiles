@@ -1,0 +1,18 @@
+name: moti
+version: 1.0.0
+description: APM project for moti
+# Which agent platforms to deploy to (uncomment to pin):
+# targets:
+#   - copilot
+#   - claude
+
+dependencies:
+  apm:
+    - zarazhangrui/frontend-slides/plugins/frontend-slides
+    - cathrynlavery/diagram-design
+    - tt-a1i/archify/archify
+    - tt-a1i/archify/archify-pr
+    - remotion-dev/skills
+  mcp: []
+includes: auto
+scripts: {}

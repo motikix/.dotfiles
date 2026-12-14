@@ -1,0 +1,18 @@
+{
+  "marketplaces": [
+    {
+      "name": "frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "path": ".claude-plugin/marketplace.json",
+      "owner": "zarazhangrui",
+      "repo": "frontend-slides"
+    },
+    {
+      "name": "diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "path": ".claude-plugin/marketplace.json",
+      "owner": "cathrynlavery",
+      "repo": "diagram-design"
+    }
+  ]
+}
