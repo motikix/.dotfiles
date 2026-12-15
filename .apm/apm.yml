@@ -13,6 +13,9 @@ dependencies:
     - tt-a1i/archify/archify
     - tt-a1i/archify/archify-pr
     - remotion-dev/skills
+    - git: herdrdev/herdr
+      skills:
+        - herdr
   mcp: []
 includes: auto
 scripts: {}
