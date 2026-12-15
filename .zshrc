@@ -43,6 +43,9 @@ export FZF_ALT_C_OPTS="--preview '$FZF_PREVIEW_DIR_CMD {}'"
 # bin
 export PATH=$HOME/.local/bin:$PATH
 
+# apm
+export APM_HOME=$HOME/.dotfiles/.apm
+
 # npm
 export NPM_CONFIG_PREFIX="$HOME/.local"
 

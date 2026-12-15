@@ -1,18 +1,14 @@
 lockfile_version: '4'
-apm_version: 0.40.0
+apm_version: 0.40.1
 manifest_targets: []
 dependencies:
 - repo_url: cathrynlavery/diagram-design
   name: diagram-design
   host: github.com
-  resolved_commit: 8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6
-  version: 2.6.192
+  resolved_commit: 649625125295c9befca4151a6c06838d2f735fd4
+  version: 2.6.259
   package_type: marketplace_plugin
-  content_hash: sha256:2e6cb45540bd8c5b8f3f037b97b14a519cc11244a7f23cebe51abbd3e4a1236c
-  discovered_via: diagram-design
-  marketplace_plugin_name: diagram-design
-  source_url: https://github.com/cathrynlavery/diagram-design
-  source_digest: sha256:620caea715431c787f99b5b844d38607c75f992677e887008b232e9a21e7c242
+  content_hash: sha256:12f07d0f64582637539e1a3e6f3d15873725b98e677e3a7d9f7d9d77840d6b52
   declared_license: MIT
   carried_licenses:
   - path: .apm/skills/diagram-design/LICENSE
@@ -24,16 +20,16 @@ dependencies:
   native_plugin:
     name: diagram-design
     root: .agents/plugins/diagram-design
-    fingerprint: sha256:d339b10d13db6f0d647bc2c2072e0aa6ea03217b0b1560bf9ca7d46762b2c636
+    fingerprint: sha256:6ffd5f6c8b611ece6fd705fb414e3ebb6157f458957e73eb16cdb60a8f12e00c
     marketplace:
-      name: apm-u-bcdcafe6
+      name: apm-u-d374a86e
       path: /home/moti/.agents/plugins
   native_declared:
   - claude
 - repo_url: remotion-dev/skills
   name: skills
   host: github.com
-  resolved_commit: 95b307d6c8b2de01548b5c8f8a1e396c18c83bbd
+  resolved_commit: 5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a
   version: unknown
   package_type: skill_bundle
   deployed_files:
@@ -307,35 +303,35 @@ dependencies:
   - .claude/skills/remotion-upgrade/agents/openai.yaml
   - .claude/skills/remotion-upgrade/assets/remotion-icon.svg
   deployed_file_hashes:
-    .claude/skills/remotion-best-practices/SKILL.md: sha256:e5ca100fe59e22be63a8504c6dbf7952d5cce8fba4c6fa3eb3e105b3f31c6765
+    .claude/skills/remotion-best-practices/SKILL.md: sha256:78467079025caa1d3255a66f1a85270f531108f75477df472672650db872c43d
     .claude/skills/remotion-best-practices/agents/openai.yaml: sha256:752b402c013ba6f02bd827a7cc56d19e8facb159b52e2e3cecaf2d0229fdefb3
     .claude/skills/remotion-best-practices/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-best-practices/remotion-captions/REFERENCE.md: sha256:70006204d32c260eb7d7f25810d74d6166571921186648a3cf0ad4d4df3a5583
+    .claude/skills/remotion-best-practices/remotion-captions/REFERENCE.md: sha256:7de23464c082d2a9c8b5b129b913f166c05ac991adb34f980fe1679377705431
     .claude/skills/remotion-best-practices/remotion-captions/agents/openai.yaml: sha256:3b39a48bd00251cf124e80090fe1b792b73020bee858c5d48b5629256cc5f045
     .claude/skills/remotion-best-practices/remotion-captions/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-best-practices/remotion-captions/display-captions.md: sha256:be6ef79b29164119083960875a9e7a2f40f7424163964f5bcd9996af6b8a9f3c
     .claude/skills/remotion-best-practices/remotion-captions/import-srt-captions.md: sha256:e328b6845babd08ed2a747f82c59796fd1d7b85140c8eb4d36e41639779473ad
     .claude/skills/remotion-best-practices/remotion-captions/transcribe-captions.md: sha256:1556f582a9447e8d80eeadea1f42d44159e70cd5a73486f1b2c3e280de0490d3
-    .claude/skills/remotion-best-practices/remotion-create/REFERENCE.md: sha256:baf9f56d943cffdd77c499b05dd70e8e1338ec7456b40978ded715770253b7c0
+    .claude/skills/remotion-best-practices/remotion-create/REFERENCE.md: sha256:9a5d41227f7bb7a41d2f07821d68e544e132e1f1babc26d4ee71d3992ca91998
     .claude/skills/remotion-best-practices/remotion-create/agents/openai.yaml: sha256:ff3b357b492da1791c672e18ae401a23c31bd1e6f1fa6f98c5efabbb3124bd9c
     .claude/skills/remotion-best-practices/remotion-create/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-best-practices/remotion-create/tailwind.md: sha256:3ef07d3225d212af6a5076e62797a04d22d394434dcdbe2c050dab0d92806f36
     .claude/skills/remotion-best-practices/remotion-create/video-layout.md: sha256:7ad94c22e3ad87671292ebb9b22f234c544d6c7fed13f8cb112b84b0f7077d4c
-    .claude/skills/remotion-best-practices/remotion-docs/REFERENCE.md: sha256:e5a95808b9fb458bb7482f2183580373cf4a3533a47e0647f0cb0cc5713c7ad0
+    .claude/skills/remotion-best-practices/remotion-docs/REFERENCE.md: sha256:152bf9e95cb539ea335e12f4fb74e414e7b8bb0f3e89451902c491f55937f322
     .claude/skills/remotion-best-practices/remotion-docs/agents/openai.yaml: sha256:ab02cb3008e6fc0702d7a601bfdd2f332e1224fda3c37de0265c24311c00d456
     .claude/skills/remotion-best-practices/remotion-docs/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-best-practices/remotion-elements/REFERENCE.md: sha256:aac04beb06cd803775d8f7ae9a17c5ea303179e1a80bcc50ad8e3eb177371457
+    .claude/skills/remotion-best-practices/remotion-elements/REFERENCE.md: sha256:0268d14d5fad5362b4d8dd4ab4da3aa434fca653f9fd10609a6a9b16985fee28
     .claude/skills/remotion-best-practices/remotion-elements/agents/openai.yaml: sha256:773b99dcbee346d76ecb7ad4bc4430b67e69879e5e01d65a70ab951332dca20d
     .claude/skills/remotion-best-practices/remotion-elements/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md: sha256:c3f586d89ea451d7d2f30350701c441405ab05866067e41268b1a5291b541d56
+    .claude/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md: sha256:119185e5ee6d17870486792873816a773160c468e8a076840fd9da43b653c8d1
     .claude/skills/remotion-best-practices/remotion-interactivity/agents/openai.yaml: sha256:84cd86b0b10e1f8b5be97bbd46677d5f618304303d922f1016ce0ea6a015d4b9
     .claude/skills/remotion-best-practices/remotion-interactivity/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-best-practices/remotion-interactivity/inline-effects.md: sha256:e2204691164855f195ffefc88706785089153a1e97dae06781841575892a30a6
     .claude/skills/remotion-best-practices/remotion-interactivity/timeline-structure.md: sha256:e75a122d41f51f2f049a3c4c69653f3fd4bbd3e5540ffc117e16291ed1d30dfa
-    .claude/skills/remotion-best-practices/remotion-license/REFERENCE.md: sha256:40c4c9216507f302fd6571013355df625d9a3fa7f16465f8679be45ee24af41c
+    .claude/skills/remotion-best-practices/remotion-license/REFERENCE.md: sha256:b55a92ba2d8bf3197fe11629b0d21e183aaa0fba62a3e0ebfc45d6e578fda0e3
     .claude/skills/remotion-best-practices/remotion-license/agents/openai.yaml: sha256:76cdd809ef2d254d683038df9471755803d799a5d521e6b718b4b7956b61795d
     .claude/skills/remotion-best-practices/remotion-license/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-best-practices/remotion-maps/REFERENCE.md: sha256:6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0
+    .claude/skills/remotion-best-practices/remotion-maps/REFERENCE.md: sha256:26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae
     .claude/skills/remotion-best-practices/remotion-maps/agents/openai.yaml: sha256:9c6c75daec6eabd78cf6fbc7169be3f7dde934df1316e41df6658052056b29ee
     .claude/skills/remotion-best-practices/remotion-maps/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md: sha256:352fe575545f72929e398ed5af0e701d30124281059f2dbb4eb4da34e492ca18
@@ -357,14 +353,14 @@ dependencies:
     .claude/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/render-stability.md: sha256:96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9
     .claude/skills/remotion-best-practices/remotion-maps/techniques/static-map/TECHNIQUE.md: sha256:1d2b15f2e09cbb2b2ba0d5a6ec54ecf619b6696acced0b7bec7e010fbe1f1f03
     .claude/skills/remotion-best-practices/remotion-markup/3d.md: sha256:42cef6d68fb4a266ab495d35df0c60e03672b0d85c043f9b567f6aa7ff00dd0d
-    .claude/skills/remotion-best-practices/remotion-markup/REFERENCE.md: sha256:b8d9678223d1e3d9375c0f8910e28197dfa82fa66829cf0eaa3d0c9c69978246
+    .claude/skills/remotion-best-practices/remotion-markup/REFERENCE.md: sha256:fb9618c56961f53915065d0e1684f56c47104e3436d995e739720d7681be8d3a
     .claude/skills/remotion-best-practices/remotion-markup/agents/openai.yaml: sha256:79e440561b613adf930f61b9f2ececc3284dfd92d06c4c282b73b461ffd16cb6
     .claude/skills/remotion-best-practices/remotion-markup/arabic-text.md: sha256:e062dc1e589275d98dd21d32ab08211cd85c2111b36a6fb522203a2ad1347922
     .claude/skills/remotion-best-practices/remotion-markup/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-best-practices/remotion-markup/audio-visualization.md: sha256:0f4043de86639b6390e5ab888eaa66a24a10a8bd540f1443327cb88107eae1e9
     .claude/skills/remotion-best-practices/remotion-markup/audio.md: sha256:99013f3935bd96e8e9372583e1a2a39ff1f45160388eb412ea3c565d653a78d5
     .claude/skills/remotion-best-practices/remotion-markup/calculate-metadata.md: sha256:711743642a475970dcadddb71805939dd6ee8f348825818cc8897b6a01e1eef0
-    .claude/skills/remotion-best-practices/remotion-markup/color-correction.md: sha256:387bcf3bfd109d4e836fb13070d4732b2e516314746abd1991e2293e84a3d779
+    .claude/skills/remotion-best-practices/remotion-markup/color-correction.md: sha256:00b41ad10a624626cd42ddda2b12b004ef00d88840e73beaa225b93f0732a764
     .claude/skills/remotion-best-practices/remotion-markup/compositions.md: sha256:2b09427165c8708510153c83add50c0f03992bf968962bfd5e3c373860d3853c
     .claude/skills/remotion-best-practices/remotion-markup/connected-compositions.md: sha256:b3319698a63a9ecadb266d29820cdca51a35c090214bd9c25c72e9ce4d6d3a8e
     .claude/skills/remotion-best-practices/remotion-markup/cropping.md: sha256:e775c020c44261ceb11e8aec83233b8d0dcc00517e512d30eb88fe955d6b64cd
@@ -375,7 +371,7 @@ dependencies:
     .claude/skills/remotion-best-practices/remotion-markup/google-fonts.md: sha256:fff29cf692ccab0cda263cd85255cf634dbb4d1d2d99e8372b01d9fedbd6cbfd
     .claude/skills/remotion-best-practices/remotion-markup/html-in-canvas.md: sha256:28a0a7a794d67b105f7c2311eb02eca99d8c607f2e74b954319adc770a35ea1e
     .claude/skills/remotion-best-practices/remotion-markup/images.md: sha256:0e6c2af8ad73483ebbc761237f230c8c0db1bd9db6b60d01d48a24b8a4059284
-    .claude/skills/remotion-best-practices/remotion-markup/light-leaks.md: sha256:531514d4740c5a1a3798782300db69ebfe8f61191fc7852960bc5bdf5b82200b
+    .claude/skills/remotion-best-practices/remotion-markup/light-leaks.md: sha256:457e459c2c120ab291758bc88dbe08ff6658c8b7cc795db28a983e18eeb49153
     .claude/skills/remotion-best-practices/remotion-markup/local-fonts.md: sha256:d6725b548cc81c2d977a9ef27defa0992670ae533fe45baa6cbea7ef64efb7f9
     .claude/skills/remotion-best-practices/remotion-markup/lottie.md: sha256:666268c8151d91042162f9efe3f02fe8c62b4c45053614eb1a9325c169428826
     .claude/skills/remotion-best-practices/remotion-markup/measuring-dom-nodes.md: sha256:a677b976eaf1cbc3cdd29cf29a3fd546c557b9a31e6b1fd70e473fde7e828733
@@ -383,7 +379,7 @@ dependencies:
     .claude/skills/remotion-best-practices/remotion-markup/motion-blur.md: sha256:40791d4e59e6bb2f4f46da1e8fd7b29def211333688f852351f9a881ac7d20c9
     .claude/skills/remotion-best-practices/remotion-markup/multi-scene-video.md: sha256:9d4abe6b0c22e86f378871b34539ed15f4f16d3d8814fafefbc672bd8d3ce3cf
     .claude/skills/remotion-best-practices/remotion-markup/parameters.md: sha256:efe6f4565519d2d33112d500c69a1794794c3eba981d8b559a700a4fe3f9f7ec
-    .claude/skills/remotion-best-practices/remotion-markup/remotion-maps/REFERENCE.md: sha256:6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0
+    .claude/skills/remotion-best-practices/remotion-markup/remotion-maps/REFERENCE.md: sha256:26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae
     .claude/skills/remotion-best-practices/remotion-markup/remotion-maps/agents/openai.yaml: sha256:9c6c75daec6eabd78cf6fbc7169be3f7dde934df1316e41df6658052056b29ee
     .claude/skills/remotion-best-practices/remotion-markup/remotion-maps/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md: sha256:352fe575545f72929e398ed5af0e701d30124281059f2dbb4eb4da34e492ca18
@@ -414,55 +410,55 @@ dependencies:
     .claude/skills/remotion-best-practices/remotion-markup/transitions.md: sha256:2234c4f2f38288f0232b852527820c0484e586509cfb7857e86735456e482c2b
     .claude/skills/remotion-best-practices/remotion-markup/video-editing.md: sha256:527fe9398283713bf0897d32368d92f6033227e4e13a355f439870b14d707210
     .claude/skills/remotion-best-practices/remotion-markup/video-matting.md: sha256:b90d95debe27ab99b1d678d0236c2cabf5a4e19865cdab2dd0b6f27349e00415
-    .claude/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md: sha256:64d988e0ae63e897ae3c128ee82b9c65a26f2d220b6fd75a0e624b243772f659
+    .claude/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md: sha256:92b876954def9985546f1349c4381ab78c31ce9234f242559e9720c09c562c14
     .claude/skills/remotion-best-practices/remotion-multimedia/agents/openai.yaml: sha256:74e07a383bbf02808320ede199873d00a5fc976cb99d407056456b9abdfb0cb7
     .claude/skills/remotion-best-practices/remotion-multimedia/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-best-practices/remotion-multimedia/get-audio-duration.md: sha256:53b2e2ff232cae14ff9c0f7bb3ddf95c6137f7f1804cdaf50f7fe742befe0fd0
     .claude/skills/remotion-best-practices/remotion-multimedia/get-video-dimensions.md: sha256:9d4cd07f11ce8fabda258b4d826e7c9b3d6827e87ee036a2c4c8a7a5aca7db76
     .claude/skills/remotion-best-practices/remotion-multimedia/get-video-duration.md: sha256:6df955602cf7fb591ecb3f529fa9740d26ec1a4893a816aa08ea9b780379a8a0
-    .claude/skills/remotion-best-practices/remotion-render/REFERENCE.md: sha256:b249065de939e21abdc93b7c632591eb569ef58f7a76f9c4b3eacf9ff20a0470
+    .claude/skills/remotion-best-practices/remotion-render/REFERENCE.md: sha256:2db4f483bb7160abc5a2f10b401af0d85040c857aa043033c40c28ebd850a022
     .claude/skills/remotion-best-practices/remotion-render/agents/openai.yaml: sha256:386699c32fdc63840ce7ff7412953831095dc4cdf60368648378c32895281290
     .claude/skills/remotion-best-practices/remotion-render/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-best-practices/remotion-render/opentimeline.md: sha256:7789018b51381f0f0ad188937b681fa8b414d71ae9ae6f2fd4f6a4ab51e0f9a6
+    .claude/skills/remotion-best-practices/remotion-render/opentimeline.md: sha256:c9020a24ff3e42d2deb01adfd00dbacc00c837d3e595fe91e9524b8529c78e64
     .claude/skills/remotion-best-practices/remotion-render/transparent-videos.md: sha256:394ccda476e084522d544471fee92d7c65672e2cbaf2201a785c3dd5c74f31a4
-    .claude/skills/remotion-best-practices/remotion-saas/REFERENCE.md: sha256:b18b1896ae306d2fc79e26d2343f6805ab0dd2bfdb53f6a8a1315da136a1b356
+    .claude/skills/remotion-best-practices/remotion-saas/REFERENCE.md: sha256:66667f6663b14756c228c95a616e1b2e64e4b9e77fc417e4710535ec3e93f8dd
     .claude/skills/remotion-best-practices/remotion-saas/agents/openai.yaml: sha256:66be5403b3d10194c99e886372bbc1f4bdb2994fe560278bc7a39b4fbe7753a2
     .claude/skills/remotion-best-practices/remotion-saas/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-best-practices/remotion-saas/framework.md: sha256:5e35ca3306ac15ad1df189789642cefbc62c59f4929372ffc10a67165d7b04b5
     .claude/skills/remotion-best-practices/remotion-saas/player.md: sha256:cc2f2944f1158d6ff1ddfc421a6a790f99ae86f54bbe0f0b18ef8bc7485e1b05
     .claude/skills/remotion-best-practices/remotion-saas/rendering.md: sha256:bdc43fc571887f1200b062ac7d132623fd7e559a3246c5790e8a9481f759b70f
-    .claude/skills/remotion-best-practices/remotion-studio/REFERENCE.md: sha256:6ba810ec7d438aaecad904275b2c3c516a09b1547604017b43ac9563578951a4
+    .claude/skills/remotion-best-practices/remotion-studio/REFERENCE.md: sha256:307da7ddde39bd0baad8c9adb9eddcd474ee496705019fef206453b75ec70d64
     .claude/skills/remotion-best-practices/remotion-studio/agents/openai.yaml: sha256:43afba3c8088614ece62949e33a7c8350092e76436bad87ad41e1a1ccaebea5d
     .claude/skills/remotion-best-practices/remotion-studio/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md: sha256:a2b98c0fd13e989347c2c0c82b8fbef8b6fa7a0d772bd1b60e732700d6547d25
+    .claude/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md: sha256:031a724089f917a786e1cf377cb2da08c9085a31e55f25c329b8539ae11cb975
     .claude/skills/remotion-best-practices/remotion-upgrade/agents/openai.yaml: sha256:3f3bc995d3531cfb5a714fd8f951954e118909b749217cc8418a235326d003cb
     .claude/skills/remotion-best-practices/remotion-upgrade/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-captions/SKILL.md: sha256:04b16789eeb6e74418af19b2381ee5aa76f115a914a5f38458c211e4b089b245
+    .claude/skills/remotion-captions/SKILL.md: sha256:85dba68d98cc62f8a3e82d16da53a96cd2a44f1516bda6de887dc2a1f8711dd2
     .claude/skills/remotion-captions/agents/openai.yaml: sha256:3b39a48bd00251cf124e80090fe1b792b73020bee858c5d48b5629256cc5f045
     .claude/skills/remotion-captions/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-captions/display-captions.md: sha256:721c459a75f0a06f5e5361d4afb47a49a23e60b33a0add11d227a80c78264615
     .claude/skills/remotion-captions/import-srt-captions.md: sha256:e328b6845babd08ed2a747f82c59796fd1d7b85140c8eb4d36e41639779473ad
     .claude/skills/remotion-captions/transcribe-captions.md: sha256:1556f582a9447e8d80eeadea1f42d44159e70cd5a73486f1b2c3e280de0490d3
-    .claude/skills/remotion-create/SKILL.md: sha256:7ddacd4f6b3e8d20403d70fab6cf71993c4a57ea00a97f84c719d518577ae4c3
+    .claude/skills/remotion-create/SKILL.md: sha256:f1a0220537d13cdb70b34c6347ca319214d7e87ed727108acb3e34155038fae2
     .claude/skills/remotion-create/agents/openai.yaml: sha256:ff3b357b492da1791c672e18ae401a23c31bd1e6f1fa6f98c5efabbb3124bd9c
     .claude/skills/remotion-create/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-create/tailwind.md: sha256:3ef07d3225d212af6a5076e62797a04d22d394434dcdbe2c050dab0d92806f36
     .claude/skills/remotion-create/video-layout.md: sha256:7ad94c22e3ad87671292ebb9b22f234c544d6c7fed13f8cb112b84b0f7077d4c
-    .claude/skills/remotion-docs/SKILL.md: sha256:a6b5e4d744e2a90fa7c923b95e32f6e601d0b30d41f99b4c58c8ba08765a9e99
+    .claude/skills/remotion-docs/SKILL.md: sha256:27e44915b374997a8a075189ea7e795d8337552d59aa052a11506601d90f2def
     .claude/skills/remotion-docs/agents/openai.yaml: sha256:ab02cb3008e6fc0702d7a601bfdd2f332e1224fda3c37de0265c24311c00d456
     .claude/skills/remotion-docs/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-elements/SKILL.md: sha256:ec841ae440444be35b6b27a3bb85fc36bc44adaa8c4978a1090391459e862ba2
+    .claude/skills/remotion-elements/SKILL.md: sha256:a56da85eb555ffcaeab7fc3e8f99f51b45c7f04edcd8c9d436d7cf5f2c6eae39
     .claude/skills/remotion-elements/agents/openai.yaml: sha256:773b99dcbee346d76ecb7ad4bc4430b67e69879e5e01d65a70ab951332dca20d
     .claude/skills/remotion-elements/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-interactivity/SKILL.md: sha256:97796fd64a2aadba421f93cca89fd9d4a60296b76ae34bba9eb4026b5d32e6c7
+    .claude/skills/remotion-interactivity/SKILL.md: sha256:20c9865072026b25a4dba5ddbe0287841a8aa91f6daffdd5809c3bca298717c8
     .claude/skills/remotion-interactivity/agents/openai.yaml: sha256:84cd86b0b10e1f8b5be97bbd46677d5f618304303d922f1016ce0ea6a015d4b9
     .claude/skills/remotion-interactivity/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-interactivity/inline-effects.md: sha256:e2204691164855f195ffefc88706785089153a1e97dae06781841575892a30a6
     .claude/skills/remotion-interactivity/timeline-structure.md: sha256:fbf839f9f4c4d6b3713a1b87ea8ca9b85294512e7210d667fb952bc4a39a2f59
-    .claude/skills/remotion-license/SKILL.md: sha256:40c4c9216507f302fd6571013355df625d9a3fa7f16465f8679be45ee24af41c
+    .claude/skills/remotion-license/SKILL.md: sha256:b55a92ba2d8bf3197fe11629b0d21e183aaa0fba62a3e0ebfc45d6e578fda0e3
     .claude/skills/remotion-license/agents/openai.yaml: sha256:76cdd809ef2d254d683038df9471755803d799a5d521e6b718b4b7956b61795d
     .claude/skills/remotion-license/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-maps/SKILL.md: sha256:6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0
+    .claude/skills/remotion-maps/SKILL.md: sha256:26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae
     .claude/skills/remotion-maps/agents/openai.yaml: sha256:9c6c75daec6eabd78cf6fbc7169be3f7dde934df1316e41df6658052056b29ee
     .claude/skills/remotion-maps/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-maps/techniques/cesium/TECHNIQUE.md: sha256:352fe575545f72929e398ed5af0e701d30124281059f2dbb4eb4da34e492ca18
@@ -484,14 +480,14 @@ dependencies:
     .claude/skills/remotion-maps/techniques/maptiler/references/render-stability.md: sha256:96650329df3a870743b6255123e93dba866a37eb1ab1d07c8275efff0d4dead9
     .claude/skills/remotion-maps/techniques/static-map/TECHNIQUE.md: sha256:a5a1359b696dfd71acd800787eff58f1f359c8a31da14181e2c6c3430905a0c7
     .claude/skills/remotion-markup/3d.md: sha256:42cef6d68fb4a266ab495d35df0c60e03672b0d85c043f9b567f6aa7ff00dd0d
-    .claude/skills/remotion-markup/SKILL.md: sha256:3e492254e6114d954faf14d65e08e86088f7bf29952241fbfff84543e32ae67d
+    .claude/skills/remotion-markup/SKILL.md: sha256:026163f532aa7b59b1f5fc753075986dc0ac721232dd0d39215273b444306429
     .claude/skills/remotion-markup/agents/openai.yaml: sha256:79e440561b613adf930f61b9f2ececc3284dfd92d06c4c282b73b461ffd16cb6
     .claude/skills/remotion-markup/arabic-text.md: sha256:e062dc1e589275d98dd21d32ab08211cd85c2111b36a6fb522203a2ad1347922
     .claude/skills/remotion-markup/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-markup/audio-visualization.md: sha256:0f4043de86639b6390e5ab888eaa66a24a10a8bd540f1443327cb88107eae1e9
     .claude/skills/remotion-markup/audio.md: sha256:e4cab9365c92c54dcd281977b9fe7c73dd4c73e96cc08507f07db0312bba6283
     .claude/skills/remotion-markup/calculate-metadata.md: sha256:17bae84913ade56d44feb0f591676818df97c9e2c6fddd506640cf8b2a23699c
-    .claude/skills/remotion-markup/color-correction.md: sha256:387bcf3bfd109d4e836fb13070d4732b2e516314746abd1991e2293e84a3d779
+    .claude/skills/remotion-markup/color-correction.md: sha256:00b41ad10a624626cd42ddda2b12b004ef00d88840e73beaa225b93f0732a764
     .claude/skills/remotion-markup/compositions.md: sha256:e6d310773b12ea424ba79bfc35fa0db8a26d981aae9fa3a227a18e9d111620f7
     .claude/skills/remotion-markup/connected-compositions.md: sha256:437404e8081255252712a613020238c3159f3534b85232784159bae85e45fe34
     .claude/skills/remotion-markup/cropping.md: sha256:6be2030e3c441876a80f6ea7b5d0c4623accc7a587f04ae43d39834909e87bf7
@@ -502,7 +498,7 @@ dependencies:
     .claude/skills/remotion-markup/google-fonts.md: sha256:fff29cf692ccab0cda263cd85255cf634dbb4d1d2d99e8372b01d9fedbd6cbfd
     .claude/skills/remotion-markup/html-in-canvas.md: sha256:28a0a7a794d67b105f7c2311eb02eca99d8c607f2e74b954319adc770a35ea1e
     .claude/skills/remotion-markup/images.md: sha256:0e6c2af8ad73483ebbc761237f230c8c0db1bd9db6b60d01d48a24b8a4059284
-    .claude/skills/remotion-markup/light-leaks.md: sha256:531514d4740c5a1a3798782300db69ebfe8f61191fc7852960bc5bdf5b82200b
+    .claude/skills/remotion-markup/light-leaks.md: sha256:457e459c2c120ab291758bc88dbe08ff6658c8b7cc795db28a983e18eeb49153
     .claude/skills/remotion-markup/local-fonts.md: sha256:d6725b548cc81c2d977a9ef27defa0992670ae533fe45baa6cbea7ef64efb7f9
     .claude/skills/remotion-markup/lottie.md: sha256:666268c8151d91042162f9efe3f02fe8c62b4c45053614eb1a9325c169428826
     .claude/skills/remotion-markup/measuring-dom-nodes.md: sha256:a677b976eaf1cbc3cdd29cf29a3fd546c557b9a31e6b1fd70e473fde7e828733
@@ -510,7 +506,7 @@ dependencies:
     .claude/skills/remotion-markup/motion-blur.md: sha256:40791d4e59e6bb2f4f46da1e8fd7b29def211333688f852351f9a881ac7d20c9
     .claude/skills/remotion-markup/multi-scene-video.md: sha256:d541157e26dc0a1a7b81a4f3b3a90d15aa82a6eb6b9f30d515e8d7c2fa72566e
     .claude/skills/remotion-markup/parameters.md: sha256:efe6f4565519d2d33112d500c69a1794794c3eba981d8b559a700a4fe3f9f7ec
-    .claude/skills/remotion-markup/remotion-maps/REFERENCE.md: sha256:6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0
+    .claude/skills/remotion-markup/remotion-maps/REFERENCE.md: sha256:26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae
     .claude/skills/remotion-markup/remotion-maps/agents/openai.yaml: sha256:9c6c75daec6eabd78cf6fbc7169be3f7dde934df1316e41df6658052056b29ee
     .claude/skills/remotion-markup/remotion-maps/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md: sha256:352fe575545f72929e398ed5af0e701d30124281059f2dbb4eb4da34e492ca18
@@ -540,34 +536,34 @@ dependencies:
     .claude/skills/remotion-markup/transitions.md: sha256:06f8dbc2d5d0d040ee44c1a789d8722be0f66589789bf8fbb996806eee351181
     .claude/skills/remotion-markup/video-editing.md: sha256:40f760a251b771be3096ce6d19bcde00c1459d96199bc97dac9cb17cf1f51171
     .claude/skills/remotion-markup/video-matting.md: sha256:b90d95debe27ab99b1d678d0236c2cabf5a4e19865cdab2dd0b6f27349e00415
-    .claude/skills/remotion-multimedia/SKILL.md: sha256:64d988e0ae63e897ae3c128ee82b9c65a26f2d220b6fd75a0e624b243772f659
+    .claude/skills/remotion-multimedia/SKILL.md: sha256:92b876954def9985546f1349c4381ab78c31ce9234f242559e9720c09c562c14
     .claude/skills/remotion-multimedia/agents/openai.yaml: sha256:74e07a383bbf02808320ede199873d00a5fc976cb99d407056456b9abdfb0cb7
     .claude/skills/remotion-multimedia/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-multimedia/get-audio-duration.md: sha256:53b2e2ff232cae14ff9c0f7bb3ddf95c6137f7f1804cdaf50f7fe742befe0fd0
     .claude/skills/remotion-multimedia/get-video-dimensions.md: sha256:9d4cd07f11ce8fabda258b4d826e7c9b3d6827e87ee036a2c4c8a7a5aca7db76
     .claude/skills/remotion-multimedia/get-video-duration.md: sha256:6df955602cf7fb591ecb3f529fa9740d26ec1a4893a816aa08ea9b780379a8a0
-    .claude/skills/remotion-render/SKILL.md: sha256:22ebba4643e55a3b7712304ba8588e21dbd659c674a2c0af29f122d80b3fd7ef
+    .claude/skills/remotion-render/SKILL.md: sha256:b49eb3c4838f932b9227886a7f225ef0471c0196f5127faef858b3cc14c7c2f5
     .claude/skills/remotion-render/agents/openai.yaml: sha256:386699c32fdc63840ce7ff7412953831095dc4cdf60368648378c32895281290
     .claude/skills/remotion-render/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-render/opentimeline.md: sha256:7789018b51381f0f0ad188937b681fa8b414d71ae9ae6f2fd4f6a4ab51e0f9a6
+    .claude/skills/remotion-render/opentimeline.md: sha256:c9020a24ff3e42d2deb01adfd00dbacc00c837d3e595fe91e9524b8529c78e64
     .claude/skills/remotion-render/transparent-videos.md: sha256:394ccda476e084522d544471fee92d7c65672e2cbaf2201a785c3dd5c74f31a4
-    .claude/skills/remotion-saas/SKILL.md: sha256:b18b1896ae306d2fc79e26d2343f6805ab0dd2bfdb53f6a8a1315da136a1b356
+    .claude/skills/remotion-saas/SKILL.md: sha256:66667f6663b14756c228c95a616e1b2e64e4b9e77fc417e4710535ec3e93f8dd
     .claude/skills/remotion-saas/agents/openai.yaml: sha256:66be5403b3d10194c99e886372bbc1f4bdb2994fe560278bc7a39b4fbe7753a2
     .claude/skills/remotion-saas/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
     .claude/skills/remotion-saas/framework.md: sha256:5e35ca3306ac15ad1df189789642cefbc62c59f4929372ffc10a67165d7b04b5
     .claude/skills/remotion-saas/player.md: sha256:cc2f2944f1158d6ff1ddfc421a6a790f99ae86f54bbe0f0b18ef8bc7485e1b05
     .claude/skills/remotion-saas/rendering.md: sha256:84f6b55171ec901619ecaa3b15c610f82477a2ee9f3a59ac25e3d98606fdd46d
-    .claude/skills/remotion-studio/SKILL.md: sha256:6ba810ec7d438aaecad904275b2c3c516a09b1547604017b43ac9563578951a4
+    .claude/skills/remotion-studio/SKILL.md: sha256:307da7ddde39bd0baad8c9adb9eddcd474ee496705019fef206453b75ec70d64
     .claude/skills/remotion-studio/agents/openai.yaml: sha256:43afba3c8088614ece62949e33a7c8350092e76436bad87ad41e1a1ccaebea5d
     .claude/skills/remotion-studio/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-    .claude/skills/remotion-upgrade/SKILL.md: sha256:a2b98c0fd13e989347c2c0c82b8fbef8b6fa7a0d772bd1b60e732700d6547d25
+    .claude/skills/remotion-upgrade/SKILL.md: sha256:031a724089f917a786e1cf377cb2da08c9085a31e55f25c329b8539ae11cb975
     .claude/skills/remotion-upgrade/agents/openai.yaml: sha256:3f3bc995d3531cfb5a714fd8f951954e118909b749217cc8418a235326d003cb
     .claude/skills/remotion-upgrade/assets/remotion-icon.svg: sha256:5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58
-  content_hash: sha256:0b5990f22fda690a948b8e2d7a0a8b9d3de6338d5629523c9a64793f80536606
+  content_hash: sha256:eecd654b24914ee8f87f62166bc7946aab6f241abe0348ac64c2adac86adc067
 - repo_url: tt-a1i/archify
   name: archify
   host: github.com
-  resolved_commit: 686cfe363487bfa7814840eba0a1f44f06b2c4c5
+  resolved_commit: 3383334ae2d443457af080e4f611e94c26cf12a6
   version: unknown
   virtual_path: archify
   is_virtual: true
@@ -1921,7 +1917,7 @@ dependencies:
 - repo_url: tt-a1i/archify
   name: archify-pr
   host: github.com
-  resolved_commit: 686cfe363487bfa7814840eba0a1f44f06b2c4c5
+  resolved_commit: 3383334ae2d443457af080e4f611e94c26cf12a6
   version: unknown
   virtual_path: archify-pr
   is_virtual: true
@@ -1934,10 +1930,10 @@ dependencies:
   - .claude/skills/archify-pr/references/pr-workflow.md
   deployed_file_hashes:
     .claude/skills/archify-pr/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-    .claude/skills/archify-pr/SKILL.md: sha256:f4cdfd62d9a66d645d93967b9c96206058709bf258c6ba2d4aa59ff11a5f8b58
-    .claude/skills/archify-pr/bin/archify-pr.mjs: sha256:19f1a75cad4122b0c3d30d464006e13a00142de932b2fff8790c59bbd4230788
+    .claude/skills/archify-pr/SKILL.md: sha256:0c411bb740c54603ced5f35da2b3890cfbba278f342d78d1c4366ca96b03ed4f
+    .claude/skills/archify-pr/bin/archify-pr.mjs: sha256:b2d5f6549373fa59a3ca4da98ef10d9a37c8761dd0f330dd4c20a6a573d88546
     .claude/skills/archify-pr/references/pr-workflow.md: sha256:dc671e0210f8bee9409c6453ab2b06ad80612753d1e4e4a0efe83fc85abcff5f
-  content_hash: sha256:0d325a724a047bae7c2c54d740fbd00a5f9912c2a309ae7e91f20f8b2e17f87c
+  content_hash: sha256:8d2e321f5e952529dbda6a8310fc5d986f59505738262d2a8e76bcfe1baa4ccc
 - repo_url: zarazhangrui/frontend-slides
   name: frontend-slides
   host: github.com
@@ -1947,10 +1943,6 @@ dependencies:
   is_virtual: true
   package_type: marketplace_plugin
   content_hash: sha256:1a199b9ad1d990cdbf773b97cc91b3f93da8538d1d1ae837c89eda090b0b0b38
-  discovered_via: frontend-slides
-  marketplace_plugin_name: frontend-slides
-  source_url: https://github.com/zarazhangrui/frontend-slides
-  source_digest: sha256:9d3497df0560d4ec87c966a4225a10dc0a0081951937d36a8c027dc3fbf66b0b
   declared_license: MIT
   carried_licenses:
   - path: .apm/skills/frontend-slides/LICENSE
@@ -1967,7 +1959,7 @@ dependencies:
     root: .agents/plugins/frontend-slides
     fingerprint: sha256:738e2a8e96e92aece32392917756d8cef9e7814a1083b6d72f2d4e6baee201e5
     marketplace:
-      name: apm-u-bcdcafe6
+      name: apm-u-d374a86e
       path: /home/moti/.agents/plugins
   native_declared:
   - claude
@@ -2007,7 +1999,7 @@ deployments:
   owners:
   - tt-a1i/archify/archify-pr
   active_owner: tt-a1i/archify/archify-pr
-  content_hash: sha256:f4cdfd62d9a66d645d93967b9c96206058709bf258c6ba2d4aa59ff11a5f8b58
+  content_hash: sha256:0c411bb740c54603ced5f35da2b3890cfbba278f342d78d1c4366ca96b03ed4f
 - kind: project-relative
   target: claude
   value: .claude/skills/archify-pr/bin/archify-pr.mjs
@@ -2016,7 +2008,7 @@ deployments:
   owners:
   - tt-a1i/archify/archify-pr
   active_owner: tt-a1i/archify/archify-pr
-  content_hash: sha256:19f1a75cad4122b0c3d30d464006e13a00142de932b2fff8790c59bbd4230788
+  content_hash: sha256:b2d5f6549373fa59a3ca4da98ef10d9a37c8761dd0f330dd4c20a6a573d88546
 - kind: project-relative
   target: claude
   value: .claude/skills/archify-pr/references/pr-workflow.md
@@ -8082,7 +8074,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:e5ca100fe59e22be63a8504c6dbf7952d5cce8fba4c6fa3eb3e105b3f31c6765
+  content_hash: sha256:78467079025caa1d3255a66f1a85270f531108f75477df472672650db872c43d
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/agents/openai.yaml
@@ -8109,7 +8101,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:70006204d32c260eb7d7f25810d74d6166571921186648a3cf0ad4d4df3a5583
+  content_hash: sha256:7de23464c082d2a9c8b5b129b913f166c05ac991adb34f980fe1679377705431
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-captions/agents/openai.yaml
@@ -8163,7 +8155,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:baf9f56d943cffdd77c499b05dd70e8e1338ec7456b40978ded715770253b7c0
+  content_hash: sha256:9a5d41227f7bb7a41d2f07821d68e544e132e1f1babc26d4ee71d3992ca91998
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-create/agents/openai.yaml
@@ -8208,7 +8200,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:e5a95808b9fb458bb7482f2183580373cf4a3533a47e0647f0cb0cc5713c7ad0
+  content_hash: sha256:152bf9e95cb539ea335e12f4fb74e414e7b8bb0f3e89451902c491f55937f322
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-docs/agents/openai.yaml
@@ -8235,7 +8227,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:aac04beb06cd803775d8f7ae9a17c5ea303179e1a80bcc50ad8e3eb177371457
+  content_hash: sha256:0268d14d5fad5362b4d8dd4ab4da3aa434fca653f9fd10609a6a9b16985fee28
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-elements/agents/openai.yaml
@@ -8262,7 +8254,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:c3f586d89ea451d7d2f30350701c441405ab05866067e41268b1a5291b541d56
+  content_hash: sha256:119185e5ee6d17870486792873816a773160c468e8a076840fd9da43b653c8d1
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-interactivity/agents/openai.yaml
@@ -8307,7 +8299,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:40c4c9216507f302fd6571013355df625d9a3fa7f16465f8679be45ee24af41c
+  content_hash: sha256:b55a92ba2d8bf3197fe11629b0d21e183aaa0fba62a3e0ebfc45d6e578fda0e3
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-license/agents/openai.yaml
@@ -8334,7 +8326,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0
+  content_hash: sha256:26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-maps/agents/openai.yaml
@@ -8532,7 +8524,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:b8d9678223d1e3d9375c0f8910e28197dfa82fa66829cf0eaa3d0c9c69978246
+  content_hash: sha256:fb9618c56961f53915065d0e1684f56c47104e3436d995e739720d7681be8d3a
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-markup/agents/openai.yaml
@@ -8595,7 +8587,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:387bcf3bfd109d4e836fb13070d4732b2e516314746abd1991e2293e84a3d779
+  content_hash: sha256:00b41ad10a624626cd42ddda2b12b004ef00d88840e73beaa225b93f0732a764
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-markup/compositions.md
@@ -8694,7 +8686,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:531514d4740c5a1a3798782300db69ebfe8f61191fc7852960bc5bdf5b82200b
+  content_hash: sha256:457e459c2c120ab291758bc88dbe08ff6658c8b7cc795db28a983e18eeb49153
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-markup/local-fonts.md
@@ -8766,7 +8758,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0
+  content_hash: sha256:26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-markup/remotion-maps/agents/openai.yaml
@@ -9036,7 +9028,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:64d988e0ae63e897ae3c128ee82b9c65a26f2d220b6fd75a0e624b243772f659
+  content_hash: sha256:92b876954def9985546f1349c4381ab78c31ce9234f242559e9720c09c562c14
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-multimedia/agents/openai.yaml
@@ -9090,7 +9082,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:b249065de939e21abdc93b7c632591eb569ef58f7a76f9c4b3eacf9ff20a0470
+  content_hash: sha256:2db4f483bb7160abc5a2f10b401af0d85040c857aa043033c40c28ebd850a022
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-render/agents/openai.yaml
@@ -9117,7 +9109,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:7789018b51381f0f0ad188937b681fa8b414d71ae9ae6f2fd4f6a4ab51e0f9a6
+  content_hash: sha256:c9020a24ff3e42d2deb01adfd00dbacc00c837d3e595fe91e9524b8529c78e64
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-render/transparent-videos.md
@@ -9135,7 +9127,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:b18b1896ae306d2fc79e26d2343f6805ab0dd2bfdb53f6a8a1315da136a1b356
+  content_hash: sha256:66667f6663b14756c228c95a616e1b2e64e4b9e77fc417e4710535ec3e93f8dd
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-saas/agents/openai.yaml
@@ -9189,7 +9181,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:6ba810ec7d438aaecad904275b2c3c516a09b1547604017b43ac9563578951a4
+  content_hash: sha256:307da7ddde39bd0baad8c9adb9eddcd474ee496705019fef206453b75ec70d64
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-studio/agents/openai.yaml
@@ -9216,7 +9208,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:a2b98c0fd13e989347c2c0c82b8fbef8b6fa7a0d772bd1b60e732700d6547d25
+  content_hash: sha256:031a724089f917a786e1cf377cb2da08c9085a31e55f25c329b8539ae11cb975
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-best-practices/remotion-upgrade/agents/openai.yaml
@@ -9252,7 +9244,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:04b16789eeb6e74418af19b2381ee5aa76f115a914a5f38458c211e4b089b245
+  content_hash: sha256:85dba68d98cc62f8a3e82d16da53a96cd2a44f1516bda6de887dc2a1f8711dd2
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-captions/agents/openai.yaml
@@ -9315,7 +9307,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:7ddacd4f6b3e8d20403d70fab6cf71993c4a57ea00a97f84c719d518577ae4c3
+  content_hash: sha256:f1a0220537d13cdb70b34c6347ca319214d7e87ed727108acb3e34155038fae2
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-create/agents/openai.yaml
@@ -9369,7 +9361,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:a6b5e4d744e2a90fa7c923b95e32f6e601d0b30d41f99b4c58c8ba08765a9e99
+  content_hash: sha256:27e44915b374997a8a075189ea7e795d8337552d59aa052a11506601d90f2def
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-docs/agents/openai.yaml
@@ -9405,7 +9397,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:ec841ae440444be35b6b27a3bb85fc36bc44adaa8c4978a1090391459e862ba2
+  content_hash: sha256:a56da85eb555ffcaeab7fc3e8f99f51b45c7f04edcd8c9d436d7cf5f2c6eae39
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-elements/agents/openai.yaml
@@ -9441,7 +9433,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:97796fd64a2aadba421f93cca89fd9d4a60296b76ae34bba9eb4026b5d32e6c7
+  content_hash: sha256:20c9865072026b25a4dba5ddbe0287841a8aa91f6daffdd5809c3bca298717c8
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-interactivity/agents/openai.yaml
@@ -9495,7 +9487,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:40c4c9216507f302fd6571013355df625d9a3fa7f16465f8679be45ee24af41c
+  content_hash: sha256:b55a92ba2d8bf3197fe11629b0d21e183aaa0fba62a3e0ebfc45d6e578fda0e3
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-license/agents/openai.yaml
@@ -9531,7 +9523,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0
+  content_hash: sha256:26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-maps/agents/openai.yaml
@@ -9738,7 +9730,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:3e492254e6114d954faf14d65e08e86088f7bf29952241fbfff84543e32ae67d
+  content_hash: sha256:026163f532aa7b59b1f5fc753075986dc0ac721232dd0d39215273b444306429
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-markup/agents/openai.yaml
@@ -9801,7 +9793,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:387bcf3bfd109d4e836fb13070d4732b2e516314746abd1991e2293e84a3d779
+  content_hash: sha256:00b41ad10a624626cd42ddda2b12b004ef00d88840e73beaa225b93f0732a764
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-markup/compositions.md
@@ -9900,7 +9892,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:531514d4740c5a1a3798782300db69ebfe8f61191fc7852960bc5bdf5b82200b
+  content_hash: sha256:457e459c2c120ab291758bc88dbe08ff6658c8b7cc795db28a983e18eeb49153
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-markup/local-fonts.md
@@ -9972,7 +9964,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0
+  content_hash: sha256:26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-markup/remotion-maps/agents/openai.yaml
@@ -10251,7 +10243,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:64d988e0ae63e897ae3c128ee82b9c65a26f2d220b6fd75a0e624b243772f659
+  content_hash: sha256:92b876954def9985546f1349c4381ab78c31ce9234f242559e9720c09c562c14
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-multimedia/agents/openai.yaml
@@ -10314,7 +10306,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:22ebba4643e55a3b7712304ba8588e21dbd659c674a2c0af29f122d80b3fd7ef
+  content_hash: sha256:b49eb3c4838f932b9227886a7f225ef0471c0196f5127faef858b3cc14c7c2f5
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-render/agents/openai.yaml
@@ -10341,7 +10333,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:7789018b51381f0f0ad188937b681fa8b414d71ae9ae6f2fd4f6a4ab51e0f9a6
+  content_hash: sha256:c9020a24ff3e42d2deb01adfd00dbacc00c837d3e595fe91e9524b8529c78e64
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-render/transparent-videos.md
@@ -10368,7 +10360,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:b18b1896ae306d2fc79e26d2343f6805ab0dd2bfdb53f6a8a1315da136a1b356
+  content_hash: sha256:66667f6663b14756c228c95a616e1b2e64e4b9e77fc417e4710535ec3e93f8dd
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-saas/agents/openai.yaml
@@ -10431,7 +10423,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:6ba810ec7d438aaecad904275b2c3c516a09b1547604017b43ac9563578951a4
+  content_hash: sha256:307da7ddde39bd0baad8c9adb9eddcd474ee496705019fef206453b75ec70d64
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-studio/agents/openai.yaml
@@ -10467,7 +10459,7 @@ deployments:
   owners:
   - remotion-dev/skills
   active_owner: remotion-dev/skills
-  content_hash: sha256:a2b98c0fd13e989347c2c0c82b8fbef8b6fa7a0d772bd1b60e732700d6547d25
+  content_hash: sha256:031a724089f917a786e1cf377cb2da08c9085a31e55f25c329b8539ae11cb975
 - kind: project-relative
   target: claude
   value: .claude/skills/remotion-upgrade/agents/openai.yaml
