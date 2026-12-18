@@ -16,6 +16,7 @@ dependencies:
     - git: herdrdev/herdr
       skills:
         - herdr
+    - MaryCache/imozuru
   mcp: []
 includes: auto
 scripts: {}

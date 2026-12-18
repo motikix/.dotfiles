@@ -13,6 +13,13 @@
       "path": ".claude-plugin/marketplace.json",
       "owner": "cathrynlavery",
       "repo": "diagram-design"
+    },
+    {
+      "name": "imozuru",
+      "url": "https://github.com/MaryCache/imozuru",
+      "path": ".claude-plugin/marketplace.json",
+      "owner": "MaryCache",
+      "repo": "imozuru"
     }
   ]
 }

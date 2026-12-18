@@ -729,6 +729,14 @@ return {
 
   -- Syntax Highlight / Language Support
   {
+    'quint-co/quint',
+    ft = 'quint',
+    init = function()
+      vim.filetype.add({ extension = { qnt = 'quint' } })
+    end,
+    build = 'mkdir -p syntax && ln -sfn ../editor-plugins/vim/quint.vim syntax/quint.vim',
+  },
+  {
     'MeanderingProgrammer/render-markdown.nvim',
     ft = { 'markdown', 'Avante' },
     opts = {
